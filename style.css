@@ -1,0 +1,93 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mainContainer{
+    margin: 100px;
+    height: 400px;
+    width: 350px;
+    border: 3px solid black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.inp{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.inp > input{
+   
+   height: 30px;
+   width: 230px;
+   border: 2px solid black;
+   border-radius: 5px;
+   padding-left: 10px;
+}
+.inp > button {
+   width: 60px;
+   height: 30px;
+   margin: 20px 0px;
+   background-color: black;
+   color: white;
+   border-radius: 5px;
+}
+.inp > button:active{
+    scale: 0.9;
+}
+
+
+.list{
+    width: 300px;
+    height: 270px;
+    overflow-y: scroll;
+}
+.mainContainer > button {
+    align-self: flex-end;
+    margin-right: 20px;
+    margin-top: 10px;
+    height: 30px;
+    width: 90px;
+    background-color: red;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+.mainContainer > button:active {
+    scale: 0.9;
+}
+.list > li{
+    list-style-type: none;
+    background-color: rgb(146, 223, 197);
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0px 20px;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-bottom: 10px;
+    gap: 50px;
+    
+
+}
+.opt{
+    display: flex;
+    gap: 10px;
+    justify-self: flex-end;
+}
+.edit{
+    color: green;
+    justify-self: flex-end;
+}
+.delete{
+    color: red;
+    justify-self: flex-end;
+}
